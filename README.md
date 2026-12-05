@@ -12,7 +12,8 @@ Create interactive navigation, animated buttons, toggles, loading indicators and
 <lord-icon src="/icons/lock.json" trigger="hover"></lord-icon>
 ```
 
-[Documentation](https://lordicon.com/docs/web) · [Download the lock icon](https://lordicon.com/icons/wired/outline#i:wired-outline-94-lock)
+[Browse animated icons](https://lordicon.com/icons) · [Documentation](https://lordicon.com/docs/web) · [UI Components](https://components.lordicon.com/)
+
 ## Installation
 
 ```sh
