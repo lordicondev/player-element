@@ -1,13 +1,19 @@
-# Lordicon Element
+# Animated Icons for HTML & JavaScript | Lordicon
 
-`<lord-icon>` puts an animated [Lordicon](https://lordicon.com/) icon on the page; its
-attributes say when it plays.
+Bring professionally animated icons to your websites and web applications.
+
+The official [Lordicon](https://lordicon.com/) Web Player makes it easy to integrate, customize and control animated Lottie icons using a single `<lord-icon>` custom element.
+
+Built with standard Web Components, it works with plain HTML and JavaScript, as well as Angular, Vue, Svelte and Astro, without requiring a framework-specific library.
+
+Create interactive navigation, animated buttons, toggles, loading indicators and micro-interactions using declarative HTML attributes or JavaScript.
 
 ```html
 <lord-icon src="/icons/lock.json" trigger="hover"></lord-icon>
 ```
 
-## Install
+[Documentation](https://lordicon.com/docs/web) · [Download the lock icon](https://lordicon.com/icons/wired/outline#i:wired-outline-94-lock)
+## Installation
 
 ```sh
 npm install @lordicon/element
@@ -51,7 +57,7 @@ An icon holds several animations, named for what they are for: `in-*` enters, `h
 plays once, `loop-*` repeats, `morph-*` goes to a second look and back. `state` picks one;
 without it the icon's default plays. `icon.states` lists them once the icon is ready.
 
-## Triggers
+## Animation Triggers
 
 ```html
 <lord-icon trigger="click" ...></lord-icon>
@@ -286,4 +292,6 @@ npm run build      # dist/index.js, dist/lordicon.js and the type declarations
 
 ## License
 
-MIT
+The player is licensed under the [MIT License](./LICENSE.md).
+
+Lordicon icons are subject to separate [Lordicon licensing terms](https://lordicon.com/docs/licenses).
